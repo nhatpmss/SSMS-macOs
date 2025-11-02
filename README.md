@@ -1,6 +1,5 @@
-# mssql-mac
-
-
+# SSMS-macOs
+Link for dev-kit older version here: https://drive.google.com/drive/folders/1vsWOghAInwmcGJQIuBqRaW74R50w-lSM?usp=drive_link
 
 ## Cài đặt Microsoft SQL Server cho Macbook 
 
@@ -20,7 +19,7 @@ Kiểm traHomebrew đã được cài đặt thành công:
 brew --version
 ```
 
-Cài đặt docker, visual studio code, azure data studio 
+Cài đặt docker, visual studio code và azure data studio 
 ```bash
 brew install --cask docker visual-studio-code azure-data-studio
 ```
